@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  @apply bg-brand-canvas font-body text-brand-text antialiased;
+  background-image: radial-gradient(circle at 12% 20%, rgba(99, 102, 241, 0.08), transparent 32%),
+    radial-gradient(circle at 86% 8%, rgba(16, 185, 129, 0.12), transparent 28%);
+}
+
+main {
+  @apply min-h-screen;
+}
